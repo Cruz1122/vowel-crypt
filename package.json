@@ -1,0 +1,42 @@
+{
+  "name": "vowel-crypt",
+  "version": "0.2.0",
+  "description": "Agent skill for deterministic nine-language speech-like mumbling and dialect rendering from recorded vowel transitions.",
+  "license": "MIT",
+  "author": "Cruz1122",
+  "homepage": "https://github.com/Cruz1122/vowel-crypt#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cruz1122/vowel-crypt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cruz1122/vowel-crypt/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-skills",
+    "codex-skills",
+    "ai-agents",
+    "mumbling",
+    "gibberish",
+    "speech-synthesis",
+    "voice",
+    "dialects",
+    "npc",
+    "animatics",
+    "lip-sync",
+    "procedural-audio"
+  ],
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE",
+    "examples/reference-bank"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

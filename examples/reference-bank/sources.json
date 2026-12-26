@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Open_front_unrounded_vowel.ogg",
+    "file": "a.wav",
+    "author": "Denelson83",
+    "license": "CC BY-SA 3.0",
+    "original_sha256": "bfb25c2357cbd18b1a906712b676fb3a878682218514e0c3c68975c81a40b06f"
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Close-mid_front_unrounded_vowel.ogg",
+    "file": "e.wav",
+    "author": "Denelson83",
+    "license": "CC BY-SA 3.0",
+    "original_sha256": "521ff5063c0893d8da87c2ad7b07a0e28995741a5856f821d4cbf8628820eff6"
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg",
+    "file": "i.wav",
+    "author": "Denelson83",
+    "license": "CC BY-SA 3.0",
+    "original_sha256": "b56dd3aaa59b5a7b1dc61892d1386652d5937fb0eccca8fe8e7faaea6b90b69d"
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Close-mid_back_rounded_vowel.ogg",
+    "file": "o.wav",
+    "author": "Denelson83",
+    "license": "CC BY-SA 3.0",
+    "original_sha256": "cef0c5c4b905afac7d4405b6838ca310d4035a05e6731cb113e349b29ed23c26"
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg",
+    "file": "u.wav",
+    "author": "Denelson83",
+    "license": "CC BY-SA 3.0",
+    "original_sha256": "3597a60cbf5197882365d58a4251db925f9f6855ba8c612e870817cb9eab8bac"
+  }
+]

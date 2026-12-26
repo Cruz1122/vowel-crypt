@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "Reference Vowels",
+  "units": [
+    {
+      "from": "a",
+      "to": "a",
+      "file": "a.wav",
+      "start": 0.03,
+      "end": 0.23
+    },
+    {
+      "from": "e",
+      "to": "e",
+      "file": "e.wav",
+      "start": 0.03,
+      "end": 0.23
+    },
+    {
+      "from": "i",
+      "to": "i",
+      "file": "i.wav",
+      "start": 0.2,
+      "end": 0.4
+    },
+    {
+      "from": "o",
+      "to": "o",
+      "file": "o.wav",
+      "start": 0.05,
+      "end": 0.25
+    },
+    {
+      "from": "u",
+      "to": "u",
+      "file": "u.wav",
+      "start": 0.19,
+      "end": 0.39
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vowel-crypt"
+version = "0.2.0"
+description = "Deterministic speech-like mumbling in nine languages from recorded vowel transitions."
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = [
+  "agent-skills",
+  "mumbling",
+  "gibberish",
+  "speech-synthesis",
+  "voice",
+  "dialects",
+  "audio",
+  "npc",
+  "animatics",
+  "lip-sync",
+  "procedural-audio",
+]
+classifiers = [
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Homepage = "https://github.com/Cruz1122/vowel-crypt"
+Repository = "https://github.com/Cruz1122/vowel-crypt"
+Issues = "https://github.com/Cruz1122/vowel-crypt/issues"
+Changelog = "https://github.com/Cruz1122/vowel-crypt/releases"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+vowel-crypt = "vowel_crypt.cli:main"
+vowel-crypt-mcp = "vowel_crypt.mcp:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
